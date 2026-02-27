@@ -1,0 +1,10 @@
+export const trackLead = () => {};
+export const trackTestStart = () => {};
+export const trackTestComplete = (_mbti: string) => {};
+export const trackTestProgress = (_step: number, _total: number) => {};
+export const trackViewItem = (_mbti: string) => {};
+export const trackAddToCart = (_mbti: string) => {};
+export const trackBeginCheckout = (_mbti: string) => {};
+export const trackPurchase = (_checkoutId: string) => {};
+export const trackLogin = (_method: string) => {};
+export const trackSignUp = (_method: string) => {};
